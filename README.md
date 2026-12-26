@@ -6,15 +6,15 @@ Plugins for **Counter-Strike 1.6** and **CS2** servers, web panels, website temp
 
 > This repository is a list of the products. The files are not here: each product links to its page on the site, where you can read the documentation and download it.
 
-**Jump to:** <a href="#free">Free</a> (3) · <a href="#counter-strike-2-plugins">Counter-Strike 2 Plugins</a> (11) · <a href="#counter-strike-1-6-amxx-plugins">Counter-Strike 1.6 AMXX Plugins</a> (9) · <a href="#cms-content-management-systems">CMS (Content Management Systems)</a> (4) · <a href="#gaming-web-templates">Gaming WEB Templates</a> (3) · <a href="#counter-strike-global-offensive-plugins">Counter-Strike Global Offensive Plugins</a> (2) · <a href="#custom-cms-extensions-addons">Custom CMS Extensions &amp; Addons</a> (1) · <a href="#fivem-scripts">FiveM Scripts</a> (1) · <a href="#phpbb-styles-extensions">phpBB Styles / Extensions</a> (1)
+**Jump to:** <a href="#free">Free</a> (3) · <a href="#counter-strike-2-plugins">Counter-Strike 2 Plugins</a> (11) · <a href="#counter-strike-1-6-amxx-plugins">Counter-Strike 1.6 AMXX Plugins</a> (9) · <a href="#cms-content-management-systems">CMS (Content Management Systems)</a> (5) · <a href="#gaming-web-templates">Gaming WEB Templates</a> (3) · <a href="#counter-strike-global-offensive-plugins">Counter-Strike Global Offensive Plugins</a> (2) · <a href="#custom-cms-extensions-addons">Custom CMS Extensions &amp; Addons</a> (1) · <a href="#fivem-scripts">FiveM Scripts</a> (1) · <a href="#phpbb-styles-extensions">phpBB Styles / Extensions</a> (1)
 
 ## Newest
 
+- [ServerTracker – Game Server List Website Script (PHP)](https://codestrike.store/resource/servertracker-game-server-list-website-script) – €49.99, 2026-12-26
 - [CS 1.6 Weapon Skins Plugin – Custom Weapon Models &amp; Bonuses | AMXX](https://codestrike.store/resource/cs-16-weapon-skins-plugin-custom-weapon-models-bonuses-amxx) – €14.99, 2026-12-15
 - [CS2 VIP Info – Panorama VIP Shop Panel](https://codestrike.store/resource/cs2-vip-info-panorama-vip-shop-panel) – €3.99, 2026-12-09
 - [CS2 Stats Ultimate – Advanced Player Statistics &amp; Panorama UI](https://codestrike.store/resource/cs2-stats-ultimate-advanced-player-statistics-panorama-ui) – €9.99, 2026-11-23
 - [❄️ SnowFall – CS2 Dynamic Snow Effect](https://codestrike.store/resource/snowfall-cs2-dynamic-snow-effect) – €7.99, 2026-11-20
-- [CS2 Admin Plugin – Bans, Gags &amp; Admins in MySQL](https://codestrike.store/resource/admin-manager-complete-cs2-admin-system) – €7.99, 2026-10-02
 
 ## Free
 
@@ -134,6 +134,10 @@ You need a free account on the site to download them.
 ## CMS (Content Management Systems)
 
 <table>
+<tr>
+<td width="210"><a href="https://codestrike.store/resource/servertracker-game-server-list-website-script"><img src="https://codestrike.store/uploads/resources/servertracker-game-server-list-website-script_1798287816_240x135.webp" width="200" alt=""></a></td>
+<td><b><a href="https://codestrike.store/resource/servertracker-game-server-list-website-script">ServerTracker – Game Server List Website Script (PHP)</a></b><br>PHP script for your own game server list: live players, maps and charts for Minecraft, CS 1.6, CS2 and more. Paid boosts, Stripe, PayPal and admin panel.<br><br><b>€49.99</b> · v1.0.0 · <a href="https://codestrike.store/resource/servertracker-game-server-list-website-script">Details</a> · <a href="https://demos.codestrike.store/servertracker/">Demo</a></td>
+</tr>
 <tr>
 <td width="210"><a href="https://codestrike.store/resource/cms-nexusrp-fivem-applications-theme"><img src="https://codestrike.store/uploads/resources/cms-nexusrp-fivem-applications-theme_1778243804_240x135.webp" width="200" alt=""></a></td>
 <td><b><a href="https://codestrike.store/resource/cms-nexusrp-fivem-applications-theme">NexusRP FiveM CMS – Roleplay Website with Applications</a></b><br>Full FiveM roleplay website CMS: the NexusRP theme plus a dynamic application system with its own admin panel. Built with PHP 8, MySQL and TailwindCSS.<br><br><b>€24.99</b> · v1.0.0 · <a href="https://codestrike.store/resource/cms-nexusrp-fivem-applications-theme">Details</a></td>
