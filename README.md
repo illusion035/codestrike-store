@@ -136,7 +136,7 @@ You need a free account on the site to download them.
 <table>
 <tr>
 <td width="210"><a href="https://codestrike.store/resource/servertracker-game-server-list-website-script"><img src="https://codestrike.store/uploads/resources/servertracker-game-server-list-website-script_1798287816_240x135.webp" width="200" alt=""></a></td>
-<td><b><a href="https://codestrike.store/resource/servertracker-game-server-list-website-script">ServerTracker – Game Server List Website Script (PHP)</a></b><br>PHP script for your own game server list: live players, maps and charts for Minecraft, CS 1.6, CS2 and more. Paid boosts, Stripe, PayPal and admin panel.<br><br><b>€49.99</b> · v1.0.0 · <a href="https://codestrike.store/resource/servertracker-game-server-list-website-script">Details</a> · <a href="https://demos.codestrike.store/servertracker/">Demo</a></td>
+<td><b><a href="https://codestrike.store/resource/servertracker-game-server-list-website-script">ServerTracker – Game Server List Website Script (PHP)</a></b><br>PHP script for your own game server list: live players, maps and charts for Minecraft, CS 1.6, CS2 and more. Paid boosts, Stripe, PayPal and admin panel.<br><br><b>€49.99</b> · v1.0.1 · <a href="https://codestrike.store/resource/servertracker-game-server-list-website-script">Details</a> · <a href="https://demos.codestrike.store/servertracker/">Demo</a></td>
 </tr>
 <tr>
 <td width="210"><a href="https://codestrike.store/resource/cms-nexusrp-fivem-applications-theme"><img src="https://codestrike.store/uploads/resources/cms-nexusrp-fivem-applications-theme_1778243804_240x135.webp" width="200" alt=""></a></td>
