@@ -229,4 +229,4 @@ Plugins, websites and Discord bots are also made to order: [custom orders](https
 
 [Website](https://codestrike.store) · [Discord](https://discord.gg/hacD4ZGm3J) · [YouTube](https://www.youtube.com/@codestrikestore)
 
-<sub>This list is built automatically from the site. Prices as of December 2026; the price on the site is the valid one.</sub>
+<sub>This list is built automatically from the site. Prices as of January 2027; the price on the site is the valid one.</sub>
