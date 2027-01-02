@@ -11,7 +11,7 @@ Plugins for **Counter-Strike 1.6** and **CS2** servers, web panels, website temp
 ## Newest
 
 - [ServerTracker – Game Server List Website Script (PHP)](https://codestrike.store/resource/servertracker-game-server-list-website-script) – €49.99, 2026-12-26
-- [CS 1.6 Weapon Skins Plugin – Custom Weapon Models &amp; Bonuses | AMXX](https://codestrike.store/resource/cs-16-weapon-skins-plugin-custom-weapon-models-bonuses-amxx) – €14.99, 2026-12-15
+- [CS 1.6 Weapon Skins Plugin – Custom Weapon Models &amp; Bonuses | AMXX](https://codestrike.store/resource/cs-16-weapon-skins-plugin-custom-weapon-models-bonuses-amxx) – €9.99, 2026-12-15
 - [CS2 VIP Info – Panorama VIP Shop Panel](https://codestrike.store/resource/cs2-vip-info-panorama-vip-shop-panel) – €3.99, 2026-12-09
 - [CS2 Stats Ultimate – Advanced Player Statistics &amp; Panorama UI](https://codestrike.store/resource/cs2-stats-ultimate-advanced-player-statistics-panorama-ui) – €9.99, 2026-11-23
 - [❄️ SnowFall – CS2 Dynamic Snow Effect](https://codestrike.store/resource/snowfall-cs2-dynamic-snow-effect) – €7.99, 2026-11-20
@@ -82,7 +82,7 @@ You need a free account on the site to download them.
 </tr>
 <tr>
 <td width="210"><a href="https://codestrike.store/resource/cs2-mvpsystem"><img src="https://codestrike.store/uploads/resources/cs2-mvpsystem_1765926686_240x135.webp" width="200" alt=""></a></td>
-<td><b><a href="https://codestrike.store/resource/cs2-mvpsystem">CS2 MVP Plugin – Round MVP Announcer with Stats</a></b><br>CS2 MVP plugin for CounterStrikeSharp: picks the round MVP by kills, damage, headshots or assists and announces it in colored chat and an on-screen HUD.<br><br><b>€7.99</b> · v1.0.0 · <a href="https://codestrike.store/resource/cs2-mvpsystem">Details</a></td>
+<td><b><a href="https://codestrike.store/resource/cs2-mvpsystem">CS2 MVP Plugin – Round MVP Announcer with Stats</a></b><br>CS2 MVP plugin for CounterStrikeSharp: picks the round MVP by kills, damage, headshots or assists and announces it in colored chat and an on-screen HUD.<br><br><b>€7.99</b> · v1.1.0 · <a href="https://codestrike.store/resource/cs2-mvpsystem">Details</a></td>
 </tr>
 </table>
 
@@ -92,8 +92,8 @@ You need a free account on the site to download them.
 
 <table>
 <tr>
-<td width="210"><a href="https://codestrike.store/resource/cs-16-weapon-skins-plugin-custom-weapon-models-bonuses-amxx"><img src="https://codestrike.store/uploads/resources/cs-16-weapon-skins-plugin-custom-weapon-models-bonuses-amxx_1797334800_240x135.webp" width="200" alt=""></a></td>
-<td><b><a href="https://codestrike.store/resource/cs-16-weapon-skins-plugin-custom-weapon-models-bonuses-amxx">CS 1.6 Weapon Skins Plugin – Custom Weapon Models &amp; Bonuses | AMXX</a></b><br>Bring CS2-style weapon skins to your CS 1.6 server! Customize every weapon with unique skins, persistent weapon models, VIP and rank unlocks, and configurable gameplay bonuses.<br><br><b>€14.99</b> · v1.0.0 · <a href="https://codestrike.store/resource/cs-16-weapon-skins-plugin-custom-weapon-models-bonuses-amxx">Details</a></td>
+<td width="210"><a href="https://codestrike.store/resource/cs-16-weapon-skins-plugin-custom-weapon-models-bonuses-amxx"><img src="https://codestrike.store/uploads/resources/cs-16-weapon-skins-plugin-custom-weapon-models-bonuses-amxx_1798839437_240x135.webp" width="200" alt=""></a></td>
+<td><b><a href="https://codestrike.store/resource/cs-16-weapon-skins-plugin-custom-weapon-models-bonuses-amxx">CS 1.6 Weapon Skins Plugin – Custom Weapon Models &amp; Bonuses | AMXX</a></b><br>Bring CS2-style weapon skins to your CS 1.6 server! Customize every weapon with unique skins, persistent weapon models, VIP and rank unlocks, and configurable gameplay bonuses.<br><br><b>€9.99</b> · v1.0.0 · <a href="https://codestrike.store/resource/cs-16-weapon-skins-plugin-custom-weapon-models-bonuses-amxx">Details</a></td>
 </tr>
 <tr>
 <td width="210"><a href="https://codestrike.store/resource/amxx-codestrike-ban-system-advanced-ban-management"><img src="https://codestrike.store/uploads/resources/amxx-codestrike-ban-system-advanced-ban-management_1788106070_240x135.webp" width="200" alt=""></a></td>
